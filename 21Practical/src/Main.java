@@ -1,0 +1,54 @@
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    public static void main(String[] args) {
+
+        BinaryTreeNode<Character> a = new BinaryTreeNode<>('a');
+        BinaryTreeNode<Character> b = new BinaryTreeNode<>('b');
+        BinaryTreeNode<Character> c = new BinaryTreeNode<>('c');
+        BinaryTreeNode<Character> d = new BinaryTreeNode<>('d');
+        BinaryTreeNode<Character> e = new BinaryTreeNode<>('e');
+
+
+        a.setLeft(b);
+        a.setRight(c);
+        b.setLeft(d);
+        b.setRight(e);
+
+
+        BinaryTree<Character> bt1 = new BinaryTree<>(a);
+        bt1.setSize(5);
+
+        BinaryTreeNode<Double> n1 = new BinaryTreeNode<>(3.4);
+        BinaryTreeNode<Double> n2 = new BinaryTreeNode<>(-1.5);
+        BinaryTreeNode<Double> n3 = new BinaryTreeNode<>(2.9);
+        BinaryTreeNode<Double> n4 = new BinaryTreeNode<>(-9.3);
+
+
+        n1.setLeft(n2);
+        n1.setRight(n3);
+        n2.setLeft(n4);
+
+
+        BinaryTree<Double> bt2 = new BinaryTree<>(n1);
+        bt2.setSize(4);
+
+        System.out.println("Tree bt1 (Level Order):");
+        System.out.println(
+                bt1.getRoot().getValue() + ", " +
+                        bt1.getRoot().getLeft().getValue() + ", " +
+                        bt1.getRoot().getRight().getValue() + ", " +
+                        bt1.getRoot().getLeft().getLeft().getValue() + ", " +
+                        bt1.getRoot().getLeft().getRight().getValue()
+        );
+
+        System.out.println("\nTree bt2 (Level Order):");
+        System.out.println(
+                bt2.getRoot().getValue() + ", " +
+                        bt2.getRoot().getLeft().getValue() + ", " +
+                        bt2.getRoot().getRight().getValue() + ", " +
+                        bt2.getRoot().getLeft().getLeft().getValue());
+
+
+    }
+}
